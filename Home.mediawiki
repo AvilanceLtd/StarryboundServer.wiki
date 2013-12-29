@@ -1,0 +1,6 @@
+Welcome to the Starrybound Server wiki!
+
+==Pages==
+[[Configuration]]
+[[Linux Setup]]
+[[Permission Nodes]]
