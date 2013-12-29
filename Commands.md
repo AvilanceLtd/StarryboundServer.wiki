@@ -119,7 +119,7 @@
 
 ### /spawn
 **Description**: Warps your ship to the spawn planet.<br>
-**Permissions**: _None_<br>
+**Permissions**: world.spawn
 **Arguments**: _None_<br>
 
 ### /uptime
@@ -134,7 +134,7 @@
 
 ### /warpship
 **Description**: Warps your ship to the location of another player.<br>
-**Permissions**: _None_<br>
+**Permissions**: world.warpship
 **Arguments**: Player username (string)<br>
 
 ### /whosthere
