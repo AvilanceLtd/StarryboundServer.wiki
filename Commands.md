@@ -119,7 +119,12 @@
 
 ### /spawn
 **Description**: Warps your ship to the spawn planet.<br>
-**Permissions**: world.spawn
+**Permissions**: world.spawn<br>
+**Arguments**: _None_<br>
+
+### /starteritems [DEVEL]
+**Description**: Gives you a few starting items as specified by the server.<br>
+**Permissions**: _None_<br>
 **Arguments**: _None_<br>
 
 ### /uptime
