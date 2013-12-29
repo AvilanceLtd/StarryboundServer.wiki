@@ -1,3 +1,6 @@
+These are all of the permission nodes available for use with the group system, and permissions marked **[DEVEL]** are not in the current release (v**1.1.1**).
+
+### Permission Nodes
 **admin.***
 * admin.chat: Allows talking in the /admin chat
 * admin.ban: Ban players from the server
@@ -25,3 +28,5 @@
 
 **world.***
 * world.listplayers: Allows the ability to see all players on the current world via /whosthere
+* **[DEVEL]** world.warpship: Allows the ability to use /warpship to warp to the location of another player (No fuel charge)
+* **[DEVEL]** world.spawn: Allows the ability to use /spawn to free warp to the spawn planet.
