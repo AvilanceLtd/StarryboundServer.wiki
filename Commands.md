@@ -43,7 +43,7 @@
 **Permissions**: admin.managegroups<br>
 **Arguments**: <#TODO: Insert Group Management Page - Crashdoom><br>
 
-### /help, ?, /commands, /commandlist
+### /help, /?, /commands, /commandlist
 **Description**: Provides help for using commands<br>
 **Permissions**: _None_<br>
 **Arguments**: Command (string) [Optional]<br>
