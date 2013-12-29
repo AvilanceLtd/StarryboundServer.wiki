@@ -1,4 +1,4 @@
-Welcome to the Starrybound Server wiki!
+===Welcome to the Starrybound Server wiki!===
 
 ==Pages==
 * [[Configuration]]
