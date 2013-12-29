@@ -3,4 +3,6 @@
 ==Pages==
 * [[Configuration]]
 * [[Linux Setup]]
+* [[Commands]]
 * [[Permission Nodes]]
+* [[Group & Player Management]]
