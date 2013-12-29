@@ -93,6 +93,15 @@
 **Permissions**: client.ship (Own ship), admin.ship (All ships)<br>
 **Arguments**: Player username (string) [Optional]<br>
 
+### /shipaccess
+**Description**: Allows you to control who can access your ship.<br>
+**Permissions**: client.shipaccess<br>
+**Arguments**:<br> Mutli-usage command:<br>
+**/shipaccess status** - shows the current access-control status of your ship, with details on the blacklist, whitelist and access type.<br>
+**/shipaccess private/public** - sets your ship access type. Public means anyone (except for blacklisted players and admins) can access it, while private means only people in your ship's whitelist (and admins) can access it.<br>
+**/shipaccess allow/disallow** - adds or removes a player from the ship's whitelist.<br>
+**/shipaccess block/unblock** - adds or removes a player from the ship's blacklist.<br>
+
 ### /shutdown
 **Description**: Gracefully closes all connections.<br>
 **Permissions**: admin.shutdown<br>
