@@ -1,5 +1,3 @@
-**Last Updated:** 03:27 AM 29/12/2013 GMT+0
-
 **admin.***
 * admin.chat: Allows talking in the /admin chat
 * admin.ban: Ban players from the server
