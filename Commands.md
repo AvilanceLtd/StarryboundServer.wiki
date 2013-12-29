@@ -41,7 +41,7 @@
 ### /group
 **Description**: Allows you to manage permission groups.<br>
 **Permissions**: admin.managegroups<br>
-**Arguments**: <#TODO: Insert Group Management Page - Crashdoom><br>
+**Arguments**: See [Group & Player Management](https://github.com/AvilanceLtd/StarryboundServer/wiki/Group-&-Player-Management)<br>
 
 ### /help, /?, /commands, /commandlist
 **Description**: Provides help for using commands<br>
