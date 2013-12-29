@@ -1,4 +1,4 @@
-These are all of the permission nodes available for use with the group system, and permissions marked **[DEVEL]** are not in the current release (v**1.1.1**).
+These are all of the permission nodes available for use with the group system, and permissions marked **[DEVEL]** are not in the current release (v1.1.1).
 
 ### Permission Nodes
 **admin.***
