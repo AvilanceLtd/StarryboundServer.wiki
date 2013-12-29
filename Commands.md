@@ -1,3 +1,8 @@
+**Commands marked with [DEVEL] are not in the current release**
+
+***
+
+
 ### /admin
 **Description**: Sends a message to all online admins<br>
 **Permissions**: chat.admin (Write only), admin.chat (Read & Write)<br>
