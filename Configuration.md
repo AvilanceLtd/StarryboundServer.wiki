@@ -12,6 +12,7 @@ Your config.json file in the Starrybound folder contains all of the variables yo
 * allowSpaces: Toggles the ability to allow characters with spaces in the username (Default: true)
 * allowSymbols: Toggles the ability to allow characters special symbols (non-alphanumeric) in the username (Default: false **RECOMMENDED**) **_[It is NOT recommended to change this, change at your own risk]_**
 * freeFuelForNewPlayers: Toggles the ability for new players to use /fuel for one-time fuel allowance, recommended for spawn protected servers. (Default: true)
+* **[DEVEL]** starterItems: Sets a list of one-time starting items that can be given to new users using /starteritems. Items should be specificed as their object name (as found in the game files): for instance, coal would be "coalore". To give multiple copies of an item, use an * and then the amount. For instance, to give 5 coal ores, use "coalore*5". Leave empty to disable. (Default: empty)
 * spawnWorldProtection: Protects the spawn planet, if a planet is set using defaultWorldCoordinate and useDefaultWorldCoordinate is true (Default: false)
 * sectors: List of valid sectors on the server, used for location parsing (Default: ["alpha", "beta", "gamma", "delta", "sectorx"]) **_[It is NOT recommended to change this, change at your own risk]_**
 * allowModdedClients: Allows the ability to allow modded clients on the server (Default: true) [Please be aware: **_ANY_** modifications to the assets folder on the client will render them unable to connect if this is set to **false**]
