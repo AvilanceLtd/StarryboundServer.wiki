@@ -12,6 +12,7 @@
 * admin.ship: Allows using /ship to teleport to other player's ships
 * admin.shutdown: Allow the use of /shutdown to gracefully close the server
 * admin.restart: Allow the use of /restart to gracefully close and restart the server (Windows only, buggy on Linux)
+* admin.spawnbuild: Allows building on the spawn planet
 
 **client.***
 * client.home: Allows the use of /home to teleport to your set home planet
