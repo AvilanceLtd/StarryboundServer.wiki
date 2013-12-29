@@ -93,7 +93,7 @@
 **Permissions**: client.ship (Own ship), admin.ship (All ships)<br>
 **Arguments**: Player username (string) [Optional]<br>
 
-### /shipaccess
+### /shipaccess [DEVEL]
 **Description**: Allows you to control who can access your ship.<br>
 **Permissions**: client.shipaccess<br>
 **Arguments**:<br> Mutli-usage command:<br>
