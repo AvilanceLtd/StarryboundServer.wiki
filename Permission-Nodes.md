@@ -35,4 +35,5 @@ These are all of the permission nodes available for use with the group system, a
 **world.***
 * world.listplayers: Allows the ability to see all players on the current world via /whosthere
 * **[DEVEL]** world.warpship: Allows the ability to use /warpship to warp your ship to the location of another player (No fuel charge)
+* **[DEVEL]** world.build: Grants the ability to build on the server with the exception of the spawn world
 * **[DEVEL]** world.spawn: Allows the ability to use /spawn to free warp to the spawn planet.
