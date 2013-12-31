@@ -1,3 +1,11 @@
+### Version 1.2.1
+**Bug Fixes**:
+* Fixed issue where networkstream wasn't writable, it is now checked for.
+* Fixed buildError message.
+* Fixed default build permissions.
+* Fixed shipaccess issue
+* Fixed issue where server wasn't killed before starting listen.
+
 ### Version 1.2.0
 **Added**:
 * Added /starteritems
