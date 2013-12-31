@@ -27,3 +27,4 @@
 * Fixed issue with /list name colors
 * Fixed issue with protocol state security
 * Fixed issue with sending clientDisconnect to server
+* Fixed issue with bans.
