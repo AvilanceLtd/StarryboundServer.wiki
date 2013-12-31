@@ -1,4 +1,4 @@
-You will need to run the server at least once so all of the directories, configuration files and settings have been created. After this login to the server and log off again, find your player file (identified by your UUID, see the server console/log if you're unsure) and change the variable group to **superadmin**. You do not need to restart the server for the changes to take effect, just log in again.
+You will need to run the server at least once so all of the directories, configuration files and settings have been created. You will receive a message in your console with an authentication code you'll need to use in order to get superadmin access, the message will be "Important notice: To become SuperAdmin, you need to join the game and type /auth" followed by a 6-8 digit number. If you can't read the message in time, check your log.txt file in the starrybound directory.
 
 For all further modifications to the groups or player assignments, you can do so via in-game commands listed further in this document. All groups and player files are in JSON format, groups are read on start-up only, player files are read on join and get written to disk on leave.
 
